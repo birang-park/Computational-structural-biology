@@ -1,4 +1,4 @@
-# AI_study_computational_structural_biology
+# Computational structural biology
 
 ## Introduction
 
