@@ -17,7 +17,7 @@ A paper-driven learning portfolio in computational structural biology, biophysic
 | Status | Project | Topic | Core concepts |
 | --- | --- | --- | --- |
 | Completed | 01 | Protein Structure Representation | PDB parsing, distance matrix, contact map |
-| Planned | 02 | Structural Alignment | RMSD, rotation, SVD, Kabsch |
+| Completed | 02 | Structural Alignment | RMSD, rotation, SVD, Kabsch |
 | Planned | 03 | Protein Geometry | Dihedral angles, Ramachandran plots |
 | Planned | 04 | Sequence Alignment & Evolution | Dynamic programming, MSA, coevolution |
 | Planned | 05 | Protein Energetics | Potential energy, force fields |
